@@ -1,6 +1,6 @@
 // CONFIGURACIÓN - CAMBIA AQUÍ TU API KEY DE GOLDAPI
 const API_CONFIG = {
-    goldapi_key: 'TU_API_KEY_AQUI', // REEMPLAZA con tu clave real
+    goldapi_key: 'goldapi-19d6zf19mkocoegw-io', // REEMPLAZA con tu clave real
 };
 
 // NO toques nada más abajo de esta línea
@@ -360,4 +360,5 @@ function formatDateTime(isoStr) {
         hour: '2-digit',
         minute: '2-digit'
     });
+
 }
